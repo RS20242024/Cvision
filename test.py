@@ -8,3 +8,5 @@ plt.colorbar() # Optional: add a color bar for intensity reference
 plt.title("NumPy Array as Image")
 # change in April 30
 plt.show()
+# git push main
+
